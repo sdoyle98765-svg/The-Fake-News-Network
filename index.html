@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>The Fake News Network</title>
+  <meta name="description" content="Bringing accountability to headlines, politicians, and platforms." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@400;700&family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home">The Fake News Network</a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#government">Government</a>
+        <a href="#legacy-media">Legacy Media</a>
+        <a href="#social-media">Social Media</a>
+        <a href="#about">About Us</a>
+        <a href="#contact">Contact</a>
+        <a href="#blog">Blog</a>
+        <a href="#members">Members</a>
+        <a class="btn donate" href="#donate">Donate</a>
+      </nav>
+      <button class="hamburger" aria-label="Open menu" aria-controls="mobile-menu" aria-expanded="false">☰</button>
+    </div>
+    <nav id="mobile-menu" class="mobile-menu" hidden>
+      <a href="#government">Government</a>
+      <a href="#legacy-media">Legacy Media</a>
+      <a href="#social-media">Social Media</a>
+      <a href="#about">About Us</a>
+      <a href="#contact">Contact</a>
+      <a href="#blog">Blog</a>
+      <a href="#members">Members</a>
+      <a class="btn donate" href="#donate">Donate</a>
+    </nav>
+  </header>
+
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <h1>The Fake News Network</h1>
+        <p class="tagline">Bringing accountability to headlines, politicians, and platforms.</p>
+        <p class="lede">We surface stories that weren’t true, explain what went wrong, and show the receipts. No government, politician, or news network is innocent.</p>
+        <div class="cta-row">
+          <a class="btn primary" href="#about">Learn More</a>
+          <a class="btn outline" href="#submit">Report a Claim</a>
+        </div>
+      </div>
+      <div class="hero-art">
+        <!-- Replace assets/globe-placeholder.svg with your own artwork -->
+        <img src="assets/globe-placeholder.svg" alt="Fake News Network globe logo placeholder">
+      </div>
+    </div>
+  </section>
+
+  <section class="cards container">
+    <div class="card">
+      <h3>Government</h3>
+      <p>Track statements from elected officials and agencies with sources and transparent ratings.</p>
+      <a class="btn small" href="#government">Explore</a>
+    </div>
+    <div class="card">
+      <h3>Legacy Media</h3>
+      <p>Coverage audits of national outlets, documenting errors, missing context, and corrections.</p>
+      <a class="btn small" href="#legacy-media">Explore</a>
+    </div>
+    <div class="card">
+      <h3>Social Media</h3>
+      <p>We catalog viral posts and trace them to origins, edits, and debunks.</p>
+      <a class="btn small" href="#social-media">Explore</a>
+    </div>
+  </section>
+
+  <section id="about" class="about">
+    <div class="container">
+      <h2>About Us</h2>
+      <p>The Fake News Network exists to make the truth legible. We collect claims, attach evidence, and publish clear ratings with sources you can check yourself. We’re independent and nonpartisan.</p>
+      <ul class="pillars">
+        <li>Primary sources first</li>
+        <li>Evidence tables & links</li>
+        <li>Transparent updates</li>
+        <li>Community submissions</li>
+      </ul>
+    </div>
+  </section>
+
+  <section id="submit" class="submit container">
+    <div class="submit-inner">
+      <h2>Report a Claim</h2>
+      <p>Have a link, video, or quote that looks off? Send it and we’ll investigate.</p>
+      <a class="btn primary" href="#">Open Form</a>
+    </div>
+  </section>
+
+  <footer class="site-footer">
+    <div class="container foot-grid">
+      <div>
+        <div class="brand-sub">The Fake News Network</div>
+        <p class="fineprint">© <span id="year"></span> FNN. All rights reserved.</p>
+      </div>
+      <div class="social">
+        <a href="#" aria-label="TikTok">TikTok</a>
+        <a href="#" aria-label="Instagram">Instagram</a>
+        <a href="#" aria-label="X">X</a>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // simple mobile nav
+    const btn = document.querySelector('.hamburger');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      const open = menu.hasAttribute('hidden') ? false : true;
+      if (open) { menu.setAttribute('hidden', ''); btn.setAttribute('aria-expanded', 'false'); }
+      else { menu.removeAttribute('hidden'); btn.setAttribute('aria-expanded', 'true'); }
+    });
+    // year
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
+</body>
+</html>
